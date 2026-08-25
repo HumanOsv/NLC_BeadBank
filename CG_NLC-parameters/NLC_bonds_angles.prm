@@ -1,0 +1,112 @@
+! Consolidated CG-NLC CHARMM parameters (generated via xtb https://xtb-docs.readthedocs.io/en/latest/index.html)
+! Source molecules: CAP, DLA, GCL, KOL, LAB1, LAB2, MLA, NUC, OLA, P5L, PMT, POL, SOL, SPA, STA, TLA, T20, T80
+! Conflict resolution policy used: average of three xtb simulation replicas
+!
+
+BONDS
+!
+!V(bond) = Kb*(b - b0)**2
+!Kb [kcal/mol/A**2]  b0 [A]
+!B1       B2          Kb         b0       ! origin
+!
+C1       C1           3.093212   4.5818   ! 
+C1       C3           2.247251   4.5000   ! 
+C1       N0           3.375956   3.9200   ! 
+C1       Na           4.249522   4.1600   ! 
+C1       P1          10.963193   3.4800   ! 
+C1       SC3          5.594334   4.0415   ! 
+C1       SC5          5.021391   3.3400   ! 
+C1       SN0          9.626553   3.6650   !
+C1       SP1         10.705007   3.3700   !
+C5       C5           1.455426   4.0200   ! 
+C5       P3           2.783043   3.4650   ! 
+C5       SP1          6.806883   4.0800   ! 
+N0       N0           5.625837   4.0000   ! 
+SP1      N0           5.410373   3.7800   ! 
+SP3      N0          18.106716   2.8300   ! 
+Na       Na           7.736377   3.8700   ! 
+Na       P1           4.283461   3.2750   ! 
+Na       SP1          3.491306   3.5750   ! 
+SP3      Na          10.428776   2.5500   ! 
+P1       P1           7.804350   3.0360   ! 
+P3       P1          10.928238   2.6300   ! 
+SC3      P1           9.359032   3.6025   !
+SC5      P1          28.980601   3.3000   ! 
+SP3      P1          17.620100   2.4000   ! 
+P3       SC5          7.389759   3.0150   ! 
+SP1      P3           9.014788   3.3400   ! 
+SC5      SC3         12.543499   3.1075   ! 
+SP1      SC3         12.708771   3.0267   ! 
+SC5      SP1         20.857035   2.3133   ! 
+SC5      SP3          9.600143   3.0600   ! 
+SP1      SP1         10.228390   3.3217   ! 
+SP3      SP1         10.916049   2.9150   !
+SP3      SP3         10.963910   2.3000   ! 
+!
+ANGLES
+!
+!V(coseno) = K*(cos(theta)-cos(theta0))**2  [funct=2, Martini]
+!K [kcal/mol]  theta0 [grados]
+!B1       B2       B3         K         theta0  ! origen
+!
+C1       C1       C1           3.445666   118.60   ! cos 
+C1       C1       C3           2.425908   124.83   ! cos
+C1       C1       P1           4.051147    90.29   ! cos
+C1       C1       SC3          3.003506   117.72   ! cos 
+C1       C1       SC5          2.844168   127.48   ! cos
+C1       C1       SN0          2.718691   124.40   ! cos
+C1       C1       SP1          3.393881   107.50   ! cos
+C1       C3       C1           5.114723   120.12   ! cos
+C1       N0       C1           3.142925   134.79   ! cos
+C1       Na       SP1          3.238528   107.80   ! cos
+C1       P1       P3          14.710803   112.25   ! cos
+C1       SC3      P1           4.801028   100.58   ! cos
+SC5      SC3      C1           4.971319   123.28   ! cos
+SP1      SC3      C1           4.118865   100.63   ! cos
+C1       SC5      SP1          2.306405   125.08   ! cos
+C1       SN0      C1           8.813337    91.00   ! cos
+C1       SP1      SP1          5.879541   114.22   ! cos
+C3       C1       SP1         10.492352    96.12   ! cos
+P3       C5       C5           2.488647   115.97   ! cos
+C5       C5       SP1          4.021272   122.39   ! cos
+C5       P3       C5           6.172323   110.89   ! cos
+C5       P3       SC5          5.485182    99.47   ! cos
+SP1      P3       C5           3.059273   121.44   ! cos
+C5       SP1      SC5         26.583413    87.53   ! cos
+N0       C1       Na           3.369981   124.61   ! cos
+SC3      C1       N0           2.425908    99.65   ! cos
+N0       N0       N0           3.154876   111.09   ! cos
+SP1      N0       N0           6.560707    96.72   ! cos
+SP3      N0       N0           5.831740    88.96   ! cos
+SP1      SP1      N0           4.457457   100.88   ! cos
+SC5      SP3      N0           2.282505   139.84   ! cos
+Na       Na       Na           5.473231   108.10   ! cos
+SP1      Na       Na           9.452677    83.18   ! cos
+SP3      Na       Na           4.708413    98.04   ! cos
+SC3      P1       Na           5.210325   111.40   ! cos
+Na       SP1      SP1          5.525813    95.77   ! cos
+SC5      SP3      Na           3.931644   122.61   ! cos
+SP1      Na       P1           3.334130   106.35   ! cos 
+P1       P1       P1          48.609783    76.75   ! cos 
+SC3      P1       P1           9.195746   101.41   ! cos
+SC5      P1       P1          11.054016   123.27   ! cos 
+SP3      P1       P1          30.222275    79.15   ! cos 
+SC3      SC5      P1           9.384959    90.36   ! cos 
+SP1      SP3      P1          15.374044    98.87   ! cos
+P3       C5       SP1         22.645793    69.34   ! cos 
+SC3      P1       P3           4.851816   109.53   ! cos
+P3       SC5      P3          11.633604    99.86   ! cos
+P3       SC5      SP1         10.157744   132.36   ! cos
+SP1      SP1      P3           4.529159   108.84   ! cos
+SC3      C1       SN0          2.742591   125.68   ! cos
+SP3      P1       SC3          9.159895   120.65   ! cos
+SC3      SC5      SP1          3.477533   107.74   ! cos
+SC5      P1       SP3         10.552103   123.91   ! cos
+SC5      SP1      SP1          3.310229   127.22   ! cos
+SP1      SP1      SP1          4.804015   109.73   ! cos
+SP3      SP1      SP1          4.935468   102.47   ! cos
+SP3      SC5      SP3         12.033939    66.47   ! cos
+SP3      SP1      SP3         38.456023   101.62   ! cos
+SP3      SP3      SP3         20.972753    86.24   ! cos
+!
+END
