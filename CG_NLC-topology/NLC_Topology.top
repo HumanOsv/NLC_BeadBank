@@ -1,0 +1,925 @@
+! Topology CHARMM 
+! MOLECULE: CAP
+3 1
+
+! Generic types:
+MASS     1  C1        72.000 ! CCCC
+MASS     2  SC3       45.000 ! CCC
+MASS     3  P1        72.000 ! COC=O
+
+! Residue: CAP
+RESI CAP     0.000
+GROUP
+ATOM  CG1    C1        0.000    ! CCCC
+ATOM  CG2    C1        0.000    ! CCCC
+ATOM  CG3    C1        0.000    ! CCCC
+ATOM  CG4    SC3       0.000    ! CCC
+ATOM  CG5    SC3       0.000    ! CCC
+ATOM  CG6    SC3       0.000    ! CCC
+ATOM  CG7    P1        0.000    ! COC=O
+ATOM  CG8    P1        0.000    ! COC=O
+ATOM  CG9    P1        0.000    ! COC=O
+
+!
+BOND  CG1    CG4      
+BOND  CG2    CG5      
+BOND  CG3    CG6      
+BOND  CG4    CG7      
+BOND  CG5    CG8      
+BOND  CG6    CG9      
+BOND  CG7    CG9      
+BOND  CG8    CG9      
+
+!
+ANGLE CG1    CG4    CG7   
+ANGLE CG2    CG5    CG8   
+ANGLE CG3    CG6    CG9   
+ANGLE CG4    CG7    CG9   
+ANGLE CG5    CG8    CG9   
+ANGLE CG6    CG9    CG7   
+ANGLE CG6    CG9    CG8   
+ANGLE CG7    CG9    CG8   
+
+
+
+! MOLECULE: DLA
+4 1
+
+! Generic types:
+MASS     1  C1        72.000 ! CCCC
+MASS     2  SP3       45.000 ! CO
+MASS     3  SC3       45.000 ! CCC
+MASS     4  P1        72.000 ! COC=O
+
+! Residue: DLA
+RESI DLA     0.000
+GROUP
+ATOM  CG1    C1        0.000    ! CCCC
+ATOM  CG2    C1        0.000    ! CCCC
+ATOM  CG3    C1        0.000    ! CCCC
+ATOM  CG4    C1        0.000    ! CCCC
+ATOM  CG5    SP3       0.000    ! CO
+ATOM  CG6    SC3       0.000    ! CCC
+ATOM  CG7    SC3       0.000    ! CCC
+ATOM  CG8    P1        0.000    ! COC=O
+ATOM  CG9    P1        0.000    ! COC=O
+
+!
+BOND  CG1    CG3      
+BOND  CG2    CG4      
+BOND  CG3    CG6      
+BOND  CG4    CG7      
+BOND  CG5    CG9      
+BOND  CG6    CG8      
+BOND  CG7    CG9      
+BOND  CG8    CG9      
+
+!
+ANGLE CG1    CG3    CG6   
+ANGLE CG2    CG4    CG7   
+ANGLE CG3    CG6    CG8   
+ANGLE CG4    CG7    CG9   
+ANGLE CG5    CG9    CG7   
+ANGLE CG5    CG9    CG8   
+ANGLE CG6    CG8    CG9   
+ANGLE CG7    CG9    CG8   
+
+
+! MOLECULE: GCL
+1 1
+
+! Generic types:
+MASS     1  SP3       45.000 ! CO
+
+! Residue: GCL
+RESI GCL     0.000
+GROUP
+ATOM  CG1    SP3       0.000    ! CO
+ATOM  CG2    SP3       0.000    ! CO
+ATOM  CG3    SP3       0.000    ! CO
+
+!
+BOND  CG1    CG3      
+BOND  CG2    CG3      
+
+!
+ANGLE CG1    CG3    CG2   
+
+
+
+
+! MOLECULE: KOL
+6 1
+
+! Generic types:
+MASS     1  SP1       45.000 ! O=CO
+MASS     2  SC3       45.000 ! CCC
+MASS     3  C1        72.000 ! CCCC
+MASS     4  N0        72.000 ! CCCO
+MASS     5  Na        72.000 ! CCOC
+MASS     6  P3        72.000 ! OCCO
+
+! Residue: KOL
+RESI KOL     0.000
+GROUP
+ATOM  CG1    SP1       0.000    ! O=CO
+ATOM  CG2    SC3       0.000    ! CCC
+ATOM  CG3    C1        0.000    ! CCCC
+ATOM  CG4    N0        0.000    ! CCCO
+ATOM  CG5    C1        0.000    ! CCCC
+ATOM  CG6    Na        0.000    ! CCOC
+ATOM  CG7    SP1       0.000    ! CCO
+ATOM  CG8    SP1       0.000    ! CCO
+ATOM  CG9    SP1       0.000    ! CCO
+ATOM  CG10   SP1       0.000    ! CCO
+ATOM  CG11   SP1       0.000    ! CCO
+ATOM  CG12   SP1       0.000    ! CCO
+ATOM  CG13   SP1       0.000    ! CCO
+ATOM  CG14   SP1       0.000    ! CCO
+ATOM  CG15   SP1       0.000    ! CCO
+ATOM  CG16   SP1       0.000    ! CCO
+ATOM  CG17   SP1       0.000    ! CCO
+ATOM  CG18   SP1       0.000    ! CCO
+ATOM  CG19   SP1       0.000    ! CCO
+ATOM  CG20   P3        0.000    ! OCCO
+
+!
+BOND  CG1    CG2      
+BOND  CG2    CG3      
+BOND  CG3    CG4      
+BOND  CG4    CG5      
+BOND  CG5    CG6      
+BOND  CG6    CG7      
+BOND  CG7    CG8      
+BOND  CG8    CG9      
+BOND  CG9    CG10     
+BOND  CG10   CG11     
+BOND  CG11   CG12     
+BOND  CG12   CG13     
+BOND  CG13   CG14     
+BOND  CG14   CG15     
+BOND  CG15   CG16     
+BOND  CG16   CG17     
+BOND  CG17   CG18     
+BOND  CG18   CG19     
+BOND  CG19   CG20     
+
+!
+ANGLE CG1    CG2    CG3   
+ANGLE CG2    CG3    CG4   
+ANGLE CG3    CG4    CG5   
+ANGLE CG4    CG5    CG6   
+ANGLE CG5    CG6    CG7   
+ANGLE CG6    CG7    CG8   
+ANGLE CG7    CG8    CG9   
+ANGLE CG8    CG9    CG10  
+ANGLE CG9    CG10   CG11  
+ANGLE CG10   CG11   CG12  
+ANGLE CG11   CG12   CG13  
+ANGLE CG12   CG13   CG14  
+ANGLE CG13   CG14   CG15  
+ANGLE CG14   CG15   CG16  
+ANGLE CG15   CG16   CG17  
+ANGLE CG16   CG17   CG18  
+ANGLE CG17   CG18   CG19  
+ANGLE CG18   CG19   CG20  
+
+
+
+! MOLECULE: LAB1
+5 1
+
+! Generic types:
+MASS     1  SC5       45.000 ! CC
+MASS     2  SC3       45.000 ! CCC
+MASS     3  C1        72.000 ! CCCC
+MASS     4  SP3       45.000 ! CO
+MASS     5  P1        72.000 ! COC=O
+
+! Residue: LAB1
+RESI LAB1    0.000
+GROUP
+ATOM  CG1    SC5       0.000    ! CC
+ATOM  CG2    SC3       0.000    ! CCC
+ATOM  CG3    C1        0.000    ! CCCC
+ATOM  CG4    C1        0.000    ! CCCC
+ATOM  CG5    SP3       0.000    ! CO
+ATOM  CG6    SC3       0.000    ! CCC
+ATOM  CG7    P1        0.000    ! COC=O
+ATOM  CG8    P1        0.000    ! COC=O
+
+!
+BOND  CG1    CG2      
+BOND  CG1    CG7      
+BOND  CG2    CG3      
+BOND  CG4    CG6      
+BOND  CG5    CG7      
+BOND  CG6    CG8      
+BOND  CG7    CG8      
+
+!
+ANGLE CG2    CG1    CG7   
+ANGLE CG1    CG2    CG3   
+ANGLE CG1    CG7    CG5   
+ANGLE CG1    CG7    CG8   
+ANGLE CG4    CG6    CG8   
+ANGLE CG5    CG7    CG8   
+ANGLE CG6    CG8    CG7   
+
+
+
+! MOLECULE: LAB2
+4 1
+
+! Generic types:
+MASS     1  C1        72.000 ! CCCC
+MASS     2  P3        72.000 ! OCCO
+MASS     3  P1        72.000 ! COC=O
+MASS     4  SP1       45.000 ! O=CO
+
+! Residue: LAB2
+RESI LAB2    0.000
+GROUP
+ATOM  CG1    C1        0.000    ! CCCC
+ATOM  CG2    C1        0.000    ! CCCC
+ATOM  CG3    C1        0.000    ! CCCC
+ATOM  CG4    C1        0.000    ! CCCC
+ATOM  CG5    P3        0.000    ! OCCO
+ATOM  CG6    P1        0.000    ! COC=O
+ATOM  CG7    SP1       0.000    ! O=CO
+
+!
+BOND  CG1    CG3      
+BOND  CG1    CG7      
+BOND  CG2    CG4      
+BOND  CG3    CG4      
+BOND  CG4    CG6      
+BOND  CG5    CG6      
+
+!
+ANGLE CG3    CG1    CG7   
+ANGLE CG1    CG3    CG4   
+ANGLE CG2    CG4    CG3   
+ANGLE CG2    CG4    CG6   
+ANGLE CG3    CG4    CG6   
+ANGLE CG4    CG6    CG5   
+
+
+
+! MOLECULE: MLA
+4 1
+
+! Generic types:
+MASS     1  C1        72.000 ! CCCC
+MASS     2  SC3       45.000 ! CCC
+MASS     3  P3        72.000 ! OCCO
+MASS     4  P1        72.000 ! COC=O
+
+! Residue: MLA
+RESI MLA     0.000
+GROUP
+ATOM  CG1    C1        0.000    ! CCCC
+ATOM  CG2    C1        0.000    ! CCCC
+ATOM  CG3    SC3       0.000    ! CCC
+ATOM  CG4    P3        0.000    ! OCCO
+ATOM  CG5    P1        0.000    ! COC=O
+
+!
+BOND  CG1    CG2      
+BOND  CG2    CG3      
+BOND  CG3    CG5      
+BOND  CG4    CG5      
+
+!
+ANGLE CG1    CG2    CG3   
+ANGLE CG2    CG3    CG5   
+ANGLE CG3    CG5    CG4   
+
+
+
+! MOLECULE: NUC
+4 1
+
+! Generic types:
+MASS     1  SC5       45.000 ! CC
+MASS     2  SC3       45.000 ! CCC
+MASS     3  C1        72.000 ! CCCC
+MASS     4  P1        72.000 ! COC=O
+
+! Residue: NUC
+RESI NUC     0.000
+GROUP
+ATOM  CG1    SC5       0.000    ! CC
+ATOM  CG2    SC3       0.000    ! CCC
+ATOM  CG3    SC5       0.000    ! CC
+ATOM  CG4    SC3       0.000    ! CCC
+ATOM  CG5    SC5       0.000    ! CC
+ATOM  CG6    SC3       0.000    ! CCC
+ATOM  CG7    C1        0.000    ! CCCC
+ATOM  CG8    C1        0.000    ! CCCC
+ATOM  CG9    C1        0.000    ! CCCC
+ATOM  CG10   P1        0.000    ! COC=O
+ATOM  CG11   P1        0.000    ! COC=O
+ATOM  CG12   P1        0.000    ! COC=O
+
+!
+BOND  CG1    CG2      
+BOND  CG1    CG11     
+BOND  CG2    CG8      
+BOND  CG3    CG4      
+BOND  CG3    CG10     
+BOND  CG4    CG7      
+BOND  CG5    CG6      
+BOND  CG5    CG12     
+BOND  CG6    CG9      
+BOND  CG10   CG12     
+BOND  CG11   CG12     
+
+!
+ANGLE CG2    CG1    CG11  
+ANGLE CG1    CG2    CG8   
+ANGLE CG1    CG11   CG12  
+ANGLE CG4    CG3    CG10  
+ANGLE CG3    CG4    CG7   
+ANGLE CG3    CG10   CG12  
+ANGLE CG6    CG5    CG12  
+ANGLE CG5    CG6    CG9   
+ANGLE CG5    CG12   CG10  
+ANGLE CG5    CG12   CG11  
+ANGLE CG10   CG12   CG11  
+
+
+! MOLECULE: OLA
+4 1
+
+! Generic types:
+MASS     1  SC3       45.000 ! CCC
+MASS     2  C1        72.000 ! CCCC
+MASS     3  SP1       45.000 ! O=CO
+MASS     4  SN0       45.000 ! C=C
+
+! Residue: OLA
+RESI OLA     0.000
+GROUP
+ATOM  CG1    SC3       0.000    ! CCC
+ATOM  CG2    C1        0.000    ! CCCC
+ATOM  CG3    C1        0.000    ! CCCC
+ATOM  CG4    C1        0.000    ! CCCC
+ATOM  CG5    SP1       0.000    ! O=CO
+ATOM  CG6    SN0       0.000    ! C=C
+
+!
+BOND  CG1    CG2      
+BOND  CG1    CG5      
+BOND  CG2    CG6      
+BOND  CG3    CG4      
+BOND  CG4    CG6      
+
+!
+ANGLE CG2    CG1    CG5   
+ANGLE CG1    CG2    CG6   
+ANGLE CG2    CG6    CG4   
+ANGLE CG3    CG4    CG6   
+
+
+
+! MOLECULE: P5L
+6 1
+
+! Generic types:
+MASS     1  SP1       45.000 ! CCO
+MASS     2  C1        72.000 ! CCCC
+MASS     3  P3        72.000 ! OCCO
+MASS     4  SC3       45.000 ! CCC
+MASS     5  Na        72.000 ! CCOC
+MASS     6  P1        72.000 ! COC=O
+
+! Residue: P5L
+RESI P5L     0.000
+GROUP
+ATOM  CG1    SP1       0.000    ! CCO
+ATOM  CG2    C1        0.000    ! CCCC
+ATOM  CG3    P3        0.000    ! OCCO
+ATOM  CG4    C1        0.000    ! CCCC
+ATOM  CG5    SP1       0.000    ! CCO
+ATOM  CG6    SC3       0.000    ! CCC
+ATOM  CG7    Na        0.000    ! CCOC
+ATOM  CG8    P1        0.000    ! COC=O
+
+!
+BOND  CG1    CG3      
+BOND  CG1    CG5      
+BOND  CG2    CG4      
+BOND  CG4    CG6      
+BOND  CG5    CG7      
+BOND  CG6    CG8      
+BOND  CG7    CG8      
+
+!
+ANGLE CG3    CG1    CG5   
+ANGLE CG1    CG5    CG7   
+ANGLE CG2    CG4    CG6   
+ANGLE CG4    CG6    CG8   
+ANGLE CG5    CG7    CG8   
+ANGLE CG6    CG8    CG7   
+
+
+! MOLECULE: PMT
+3 1
+
+! Generic types:
+MASS     1  SC3       45.000 ! CCC
+MASS     2  C1        72.000 ! CCCC
+MASS     3  SP1       45.000 ! O=CO
+
+! Residue: PMT
+RESI PMT     0.000
+GROUP
+ATOM  CG1    SC3       0.000    ! CCC
+ATOM  CG2    C1        0.000    ! CCCC
+ATOM  CG3    C1        0.000    ! CCCC
+ATOM  CG4    C1        0.000    ! CCCC
+ATOM  CG5    SP1       0.000    ! O=CO
+
+!
+BOND  CG1    CG3      
+BOND  CG1    CG5      
+BOND  CG2    CG4      
+BOND  CG3    CG4      
+
+!
+ANGLE CG3    CG1    CG5   
+ANGLE CG1    CG3    CG4   
+ANGLE CG2    CG4    CG3   
+
+
+! MOLECULE: POL
+5 1
+
+! Generic types:
+MASS     1  Na        72.000 ! CCOC
+MASS     2  SP1       45.000 ! CCO
+MASS     3  SC5       45.000 ! CC
+MASS     4  SP3       45.000 ! CO
+MASS     5  N0        72.000 ! CCCO
+
+! Residue: POL
+RESI POL     0.000
+GROUP
+ATOM  CG1    Na        0.000    ! CCOC
+ATOM  CG2    SP1       0.000    ! CCO
+ATOM  CG3    SP1       0.000    ! CCO
+ATOM  CG4    SP1       0.000    ! CCO
+ATOM  CG5    Na        0.000    ! CCOC
+ATOM  CG6    SP1       0.000    ! CCO
+ATOM  CG7    SP1       0.000    ! CCO
+ATOM  CG8    SP1       0.000    ! CCO
+ATOM  CG9    SP1       0.000    ! CCO
+ATOM  CG10   SP1       0.000    ! CCO
+ATOM  CG11   SP1       0.000    ! CCO
+ATOM  CG12   SP1       0.000    ! CCO
+ATOM  CG13   SP1       0.000    ! CCO
+ATOM  CG14   SP1       0.000    ! CCO
+ATOM  CG15   SP1       0.000    ! CCO
+ATOM  CG16   SC5       0.000    ! CC
+ATOM  CG17   SP3       0.000    ! CO
+ATOM  CG18   SP3       0.000    ! CO
+ATOM  CG19   SP1       0.000    ! CCO
+ATOM  CG20   SP1       0.000    ! CCO
+ATOM  CG21   SP1       0.000    ! CCO
+ATOM  CG22   SP1       0.000    ! CCO
+ATOM  CG23   Na        0.000    ! CCOC
+ATOM  CG24   N0        0.000    ! CCCO
+ATOM  CG25   Na        0.000    ! CCOC
+ATOM  CG26   N0        0.000    ! CCCO
+ATOM  CG27   Na        0.000    ! CCOC
+ATOM  CG28   N0        0.000    ! CCCO
+ATOM  CG29   Na        0.000    ! CCOC
+ATOM  CG30   N0        0.000    ! CCCO
+
+!
+BOND  CG1    CG2      
+BOND  CG2    CG3      
+BOND  CG3    CG4      
+BOND  CG4    CG6      
+BOND  CG5    CG7      
+BOND  CG6    CG8      
+BOND  CG7    CG9      
+BOND  CG8    CG10     
+BOND  CG9    CG11     
+BOND  CG10   CG12     
+BOND  CG11   CG13     
+BOND  CG12   CG14     
+BOND  CG13   CG15     
+BOND  CG14   CG19     
+BOND  CG15   CG20     
+BOND  CG16   CG17     
+BOND  CG16   CG18     
+BOND  CG17   CG23     
+BOND  CG18   CG24     
+BOND  CG19   CG21     
+BOND  CG20   CG22     
+BOND  CG21   CG25     
+BOND  CG22   CG26     
+BOND  CG23   CG27     
+BOND  CG24   CG28     
+BOND  CG25   CG29     
+BOND  CG26   CG30     
+BOND  CG27   CG29     
+BOND  CG28   CG30     
+
+!
+ANGLE CG1    CG2    CG3   
+ANGLE CG2    CG3    CG4   
+ANGLE CG3    CG4    CG6   
+ANGLE CG4    CG6    CG8   
+ANGLE CG5    CG7    CG9   
+ANGLE CG6    CG8    CG10  
+ANGLE CG7    CG9    CG11  
+ANGLE CG8    CG10   CG12  
+ANGLE CG9    CG11   CG13  
+ANGLE CG10   CG12   CG14  
+ANGLE CG11   CG13   CG15  
+ANGLE CG12   CG14   CG19  
+ANGLE CG13   CG15   CG20  
+ANGLE CG14   CG19   CG21  
+ANGLE CG15   CG20   CG22  
+ANGLE CG17   CG16   CG18  
+ANGLE CG16   CG17   CG23  
+ANGLE CG16   CG18   CG24  
+ANGLE CG17   CG23   CG27  
+ANGLE CG18   CG24   CG28  
+ANGLE CG19   CG21   CG25  
+ANGLE CG20   CG22   CG26  
+ANGLE CG21   CG25   CG29  
+ANGLE CG22   CG26   CG30  
+ANGLE CG23   CG27   CG29  
+ANGLE CG24   CG28   CG30  
+ANGLE CG25   CG29   CG27  
+ANGLE CG26   CG30   CG28  
+
+
+! MOLECULE: SOL
+7 1
+
+! Generic types:
+MASS     1  SC5       45.000 ! CC
+MASS     2  SC3       45.000 ! CCC
+MASS     3  C1        72.000 ! CCCC
+MASS     4  SP3       45.000 ! CO
+MASS     5  SP1       45.000 ! CCO
+MASS     6  Na        72.000 ! CCOC
+MASS     7  P1        72.000 ! COC=O
+
+! Residue: SOL
+RESI SOL     0.000
+GROUP
+ATOM  CG1    SC5       0.000    ! CC
+ATOM  CG2    SC3       0.000    ! CCC
+ATOM  CG3    C1        0.000    ! CCCC
+ATOM  CG4    SP3       0.000    ! CO
+ATOM  CG5    SP1       0.000    ! CCO
+ATOM  CG6    SP1       0.000    ! CCO
+ATOM  CG7    SP1       0.000    ! CCO
+ATOM  CG8    C1        0.000    ! CCCC
+ATOM  CG9    SP1       0.000    ! CCO
+ATOM  CG10   SC3       0.000    ! CCC
+ATOM  CG11   Na        0.000    ! CCOC
+ATOM  CG12   P1        0.000    ! COC=O
+ATOM  CG13   P1        0.000    ! COC=O
+
+!
+BOND  CG1    CG2      
+BOND  CG1    CG12     
+BOND  CG2    CG3      
+BOND  CG4    CG5      
+BOND  CG4    CG12     
+BOND  CG5    CG6      
+BOND  CG6    CG7      
+BOND  CG7    CG9      
+BOND  CG8    CG10     
+BOND  CG9    CG11     
+BOND  CG10   CG13     
+BOND  CG11   CG13     
+
+!
+ANGLE CG2    CG1    CG12  
+ANGLE CG1    CG2    CG3   
+ANGLE CG1    CG12   CG4   
+ANGLE CG5    CG4    CG12  
+ANGLE CG4    CG5    CG6   
+ANGLE CG5    CG6    CG7   
+ANGLE CG6    CG7    CG9   
+ANGLE CG7    CG9    CG11  
+ANGLE CG8    CG10   CG13  
+ANGLE CG9    CG11   CG13  
+ANGLE CG10   CG13   CG11  
+
+
+! MOLECULE: SPA
+6 1
+
+! Generic types:
+MASS     1  SP3       45.000 ! OCCO
+MASS     2  C1        72.000 ! CCCC
+MASS     3  SC3       45.000 ! CCC
+MASS     4  SP1       45.000 ! COC
+MASS     5  P1        72.000 ! COC=O
+MASS     6  SN0       45.000 ! C=C
+
+! Residue: SPA
+RESI SPA     0.000
+GROUP
+ATOM  CG1    SP3       0.000    ! OCCO
+ATOM  CG2    C1        0.000    ! CCCC
+ATOM  CG3    C1        0.000    ! CCCC
+ATOM  CG4    C1        0.000    ! CCCC
+ATOM  CG5    SP3       0.000    ! CO
+ATOM  CG6    SC3       0.000    ! CCC
+ATOM  CG7    SP1       0.000    ! COC
+ATOM  CG8    P1        0.000    ! COC=O
+ATOM  CG9    SN0       0.000    ! C=C
+
+!
+BOND  CG2    CG3      
+BOND  CG3    CG9      
+BOND  CG4    CG6      
+BOND  CG4    CG9      
+BOND  CG5    CG7      
+BOND  CG5    CG8      
+BOND  CG6    CG8      
+BOND  CG1    CG7      ! constraint
+
+!
+ANGLE CG1    CG7    CG5   
+ANGLE CG2    CG3    CG9   
+ANGLE CG3    CG9    CG4   
+ANGLE CG6    CG4    CG9   
+ANGLE CG4    CG6    CG8   
+ANGLE CG7    CG5    CG8   
+ANGLE CG5    CG8    CG6   
+
+
+! MOLECULE: STA
+4 1
+
+! Generic types:
+MASS     1  SC5       45.000 ! CC
+MASS     2  SC3       45.000 ! CCC
+MASS     3  C1        72.000 ! CCCC
+MASS     4  SP1       45.000 ! O=CO
+
+! Residue: STA
+RESI STA     0.000
+GROUP
+ATOM  CG1    SC5       0.000    ! CC
+ATOM  CG2    SC3       0.000    ! CCC
+ATOM  CG3    C1        0.000    ! CCCC
+ATOM  CG4    C1        0.000    ! CCCC
+ATOM  CG5    C1        0.000    ! CCCC
+ATOM  CG6    SP1       0.000    ! O=CO
+
+!
+BOND  CG1    CG2      
+BOND  CG1    CG6      
+BOND  CG2    CG5      
+BOND  CG3    CG4      
+BOND  CG4    CG5      
+
+!
+ANGLE CG2    CG1    CG6   
+ANGLE CG1    CG2    CG5   
+ANGLE CG2    CG5    CG4   
+ANGLE CG3    CG4    CG5   
+
+
+! MOLECULE: T20
+5 1
+
+! Generic types:
+MASS     1  C1        72.000 ! CCCC
+MASS     2  SC5       45.000 ! CC
+MASS     3  SP1       45.000 ! CC=O
+MASS     4  C5        72.000 ! CCOC
+MASS     5  P3        72.000 ! OCCO
+
+! Residue: T20
+RESI T20     0.000
+GROUP
+ATOM  CG1    C1        0.000    ! CCCC
+ATOM  CG2    C1        0.000    ! CCCC
+ATOM  CG3    SC5       0.000    ! CC
+ATOM  CG4    SP1       0.000    ! CC=O
+ATOM  CG5    C5        0.000    ! CCOC
+ATOM  CG6    C5        0.000    ! CCOC
+ATOM  CG7    P3        0.000    ! OCCO
+ATOM  CG8    P3        0.000    ! OCCO
+ATOM  CG9    C5        0.000    ! CCOC
+ATOM  CG10   C5        0.000    ! CCOC
+ATOM  CG11   SP1       0.000    ! CCO
+ATOM  CG12   P3        0.000    ! OCCO
+ATOM  CG13   P3        0.000    ! OCCO
+ATOM  CG14   SP1       0.000    ! CCO
+ATOM  CG15   C5        0.000    ! CCOC
+ATOM  CG16   C5        0.000    ! CCOC
+ATOM  CG17   P3        0.000    ! OCCO
+ATOM  CG18   P3        0.000    ! OCCO
+ATOM  CG19   C5        0.000    ! CCOC
+ATOM  CG20   C5        0.000    ! CCOC
+ATOM  CG21   P3        0.000    ! OCCO
+ATOM  CG22   SP1       0.000    ! COC
+ATOM  CG23   SC5       0.000    ! CC
+
+!
+BOND  CG1    CG2      
+BOND  CG2    CG3      
+BOND  CG3    CG4      
+BOND  CG4    CG11     
+BOND  CG5    CG7      
+BOND  CG5    CG9      
+BOND  CG6    CG8      
+BOND  CG6    CG10     
+BOND  CG9    CG12     
+BOND  CG10   CG13     
+BOND  CG11   CG14     
+BOND  CG12   CG23     
+BOND  CG13   CG23     
+BOND  CG14   CG18     
+BOND  CG15   CG17     
+BOND  CG15   CG19     
+BOND  CG16   CG18     
+BOND  CG16   CG20     
+BOND  CG19   CG21     
+BOND  CG20   CG21     
+BOND  CG20   CG22     
+BOND  CG22   CG23     ! constraint
+
+!
+ANGLE CG1    CG2    CG3   
+ANGLE CG2    CG3    CG4   
+ANGLE CG3    CG4    CG11  
+ANGLE CG4    CG11   CG14  
+ANGLE CG7    CG5    CG9   
+ANGLE CG5    CG9    CG12  
+ANGLE CG8    CG6    CG10  
+ANGLE CG6    CG10   CG13  
+ANGLE CG9    CG12   CG23  
+ANGLE CG10   CG13   CG23  
+ANGLE CG11   CG14   CG18  
+ANGLE CG12   CG23   CG13  
+ANGLE CG12   CG23   CG22  
+ANGLE CG13   CG23   CG22  
+ANGLE CG14   CG18   CG16  
+ANGLE CG17   CG15   CG19  
+ANGLE CG15   CG19   CG21  
+ANGLE CG18   CG16   CG20  
+ANGLE CG16   CG20   CG21  
+ANGLE CG16   CG20   CG22  
+ANGLE CG19   CG21   CG20  
+ANGLE CG21   CG20   CG22  
+ANGLE CG20   CG22   CG23  
+
+
+! MOLECULE: T80
+6 1
+
+! Generic types:
+MASS     1  C1        72.000 ! CCCC
+MASS     2  C3        72.000 ! C=CCC
+MASS     3  SP1       45.000 ! CC=O
+MASS     4  C5        72.000 ! CCOC
+MASS     5  P3        72.000 ! OCCO
+MASS     6  SC5       45.000 ! CC
+
+! Residue: T80
+RESI T80     0.000
+GROUP
+ATOM  CG1    C1        0.000    ! CCCC
+ATOM  CG2    C1        0.000    ! CCCC
+ATOM  CG3    C3        0.000    ! C=CCC
+ATOM  CG4    C1        0.000    ! CCCC
+ATOM  CG5    SP1       0.000    ! CC=O
+ATOM  CG6    C5        0.000    ! CCOC
+ATOM  CG7    C5        0.000    ! CCOC
+ATOM  CG8    P3        0.000    ! OCCO
+ATOM  CG9    P3        0.000    ! OCCO
+ATOM  CG10   C5        0.000    ! CCOC
+ATOM  CG11   C5        0.000    ! CCOC
+ATOM  CG12   SP1       0.000    ! CCO
+ATOM  CG13   P3        0.000    ! OCCO
+ATOM  CG14   P3        0.000    ! OCCO
+ATOM  CG15   SP1       0.000    ! CCO
+ATOM  CG16   C5        0.000    ! CCOC
+ATOM  CG17   C5        0.000    ! CCOC
+ATOM  CG18   P3        0.000    ! OCCO
+ATOM  CG19   P3        0.000    ! OCCO
+ATOM  CG20   C5        0.000    ! CCOC
+ATOM  CG21   C5        0.000    ! CCOC
+ATOM  CG22   P3        0.000    ! OCCO
+ATOM  CG23   SP1       0.000    ! COC
+ATOM  CG24   SC5       0.000    ! CC
+
+!
+BOND  CG1    CG2      
+BOND  CG2    CG3      
+BOND  CG3    CG4      
+BOND  CG4    CG5      
+BOND  CG5    CG12     
+BOND  CG6    CG8      
+BOND  CG6    CG10     
+BOND  CG7    CG9      
+BOND  CG7    CG11     
+BOND  CG10   CG13     
+BOND  CG11   CG14     
+BOND  CG12   CG15     
+BOND  CG13   CG24     
+BOND  CG14   CG24     
+BOND  CG15   CG19     
+BOND  CG16   CG18     
+BOND  CG16   CG20     
+BOND  CG17   CG19     
+BOND  CG17   CG21     
+BOND  CG20   CG22     
+BOND  CG21   CG22     
+BOND  CG21   CG23     
+BOND  CG23   CG24     ! constraint
+
+!
+ANGLE CG1    CG2    CG3   
+ANGLE CG2    CG3    CG4   
+ANGLE CG3    CG4    CG5   
+ANGLE CG4    CG5    CG12  
+ANGLE CG5    CG12   CG15  
+ANGLE CG8    CG6    CG10  
+ANGLE CG6    CG10   CG13  
+ANGLE CG9    CG7    CG11  
+ANGLE CG7    CG11   CG14  
+ANGLE CG10   CG13   CG24  
+ANGLE CG11   CG14   CG24  
+ANGLE CG12   CG15   CG19  
+ANGLE CG13   CG24   CG14  
+ANGLE CG13   CG24   CG23  
+ANGLE CG14   CG24   CG23  
+ANGLE CG15   CG19   CG17  
+ANGLE CG18   CG16   CG20  
+ANGLE CG16   CG20   CG22  
+ANGLE CG19   CG17   CG21  
+ANGLE CG17   CG21   CG22  
+ANGLE CG17   CG21   CG23  
+ANGLE CG20   CG22   CG21  
+ANGLE CG22   CG21   CG23  
+ANGLE CG21   CG23   CG24  
+
+
+! MOLECULE: TLA
+3 1
+
+! Generic types:
+MASS     1  C1        72.000 ! CCCC
+MASS     2  SC3       45.000 ! CCC
+MASS     3  P1        72.000 ! COC=O
+
+! Residue: TLA
+RESI TLA     0.000
+GROUP
+ATOM  CG1    C1        0.000    ! CCCC
+ATOM  CG2    C1        0.000    ! CCCC
+ATOM  CG3    C1        0.000    ! CCCC
+ATOM  CG4    C1        0.000    ! CCCC
+ATOM  CG5    C1        0.000    ! CCCC
+ATOM  CG6    C1        0.000    ! CCCC
+ATOM  CG7    SC3       0.000    ! CCC
+ATOM  CG8    SC3       0.000    ! CCC
+ATOM  CG9    SC3       0.000    ! CCC
+ATOM  CG10   P1        0.000    ! COC=O
+ATOM  CG11   P1        0.000    ! COC=O
+ATOM  CG12   P1        0.000    ! COC=O
+
+!
+BOND  CG1    CG4      
+BOND  CG2    CG5      
+BOND  CG3    CG6      
+BOND  CG4    CG8      
+BOND  CG5    CG7      
+BOND  CG6    CG9      
+BOND  CG7    CG10     
+BOND  CG8    CG11     
+BOND  CG9    CG12     
+BOND  CG10   CG12     
+BOND  CG11   CG12     
+
+!
+ANGLE CG1    CG4    CG8   
+ANGLE CG2    CG5    CG7   
+ANGLE CG3    CG6    CG9   
+ANGLE CG4    CG8    CG11  
+ANGLE CG5    CG7    CG10  
+ANGLE CG6    CG9    CG12  
+ANGLE CG7    CG10   CG12  
+ANGLE CG8    CG11   CG12  
+ANGLE CG9    CG12   CG10  
+ANGLE CG9    CG12   CG11  
+ANGLE CG10   CG12   CG11  
+
+END
+
