@@ -1,0 +1,7 @@
+REMARK original generated coordinate pdb file
+ATOM      1  CG1 PMT L   1      -5.330  -0.740   0.330  1.00  0.00      X     
+ATOM      2  CG2 PMT L   1       5.740   0.740   1.060  1.00  0.00      X     
+ATOM      3  CG3 PMT L   1      -2.230   0.160  -1.550  1.00  0.00      X     
+ATOM      4  CG4 PMT L   1       1.630  -0.490  -0.650  1.00  0.00      X     
+ATOM      5  CG5 PMT L   1      -5.240   0.060   2.800  1.00  0.00      X     
+END

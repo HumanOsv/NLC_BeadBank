@@ -1,0 +1,65 @@
+PSF
+
+       3 !NTITLE
+ REMARKS original generated structure x-plor psf file
+ REMARKS topology KOL.top 
+ REMARKS segment X { first NONE; last NONE; auto none  }
+
+      20 !NATOM
+       1 X    1    KOL  CG1  SP1    0.000000       45.0000           0
+       2 X    1    KOL  CG2  SC3    0.000000       45.0000           0
+       3 X    1    KOL  CG3  C1     0.000000       72.0000           0
+       4 X    1    KOL  CG4  N0     0.000000       72.0000           0
+       5 X    1    KOL  CG5  C1     0.000000       72.0000           0
+       6 X    1    KOL  CG6  NA     0.000000       72.0000           0
+       7 X    1    KOL  CG7  SP1    0.000000       45.0000           0
+       8 X    1    KOL  CG8  SP1    0.000000       45.0000           0
+       9 X    1    KOL  CG9  SP1    0.000000       45.0000           0
+      10 X    1    KOL  CG10 SP1    0.000000       45.0000           0
+      11 X    1    KOL  CG11 SP1    0.000000       45.0000           0
+      12 X    1    KOL  CG12 SP1    0.000000       45.0000           0
+      13 X    1    KOL  CG13 SP1    0.000000       45.0000           0
+      14 X    1    KOL  CG14 SP1    0.000000       45.0000           0
+      15 X    1    KOL  CG15 SP1    0.000000       45.0000           0
+      16 X    1    KOL  CG16 SP1    0.000000       45.0000           0
+      17 X    1    KOL  CG17 SP1    0.000000       45.0000           0
+      18 X    1    KOL  CG18 SP1    0.000000       45.0000           0
+      19 X    1    KOL  CG19 SP1    0.000000       45.0000           0
+      20 X    1    KOL  CG20 P3     0.000000       72.0000           0
+
+      19 !NBOND: bonds
+       1       2       2       3       3       4       4       5
+       5       6       6       7       7       8       8       9
+       9      10      10      11      11      12      12      13
+      13      14      14      15      15      16      16      17
+      17      18      18      19      19      20
+
+      18 !NTHETA: angles
+       1       2       3       2       3       4       3       4       5
+       4       5       6       5       6       7       6       7       8
+       7       8       9       8       9      10       9      10      11
+      10      11      12      11      12      13      12      13      14
+      13      14      15      14      15      16      15      16      17
+      16      17      18      17      18      19      18      19      20
+
+       0 !NPHI: dihedrals
+
+
+       0 !NIMPHI: impropers
+
+
+       0 !NDON: donors
+
+
+       0 !NACC: acceptors
+
+
+       0 !NNB
+
+       0       0       0       0       0       0       0       0
+       0       0       0       0       0       0       0       0
+       0       0       0       0
+
+       1       0 !NGRP
+       0       0       0
+

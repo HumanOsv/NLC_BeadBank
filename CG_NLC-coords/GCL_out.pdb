@@ -1,0 +1,5 @@
+REMARK original generated coordinate pdb file
+ATOM      1  CG1 GCL L   1       1.660   0.110  -0.820  1.00  0.00      X     
+ATOM      2  CG2 GCL L   1      -1.360   0.820   0.660  1.00  0.00      X     
+ATOM      3  CG3 GCL L   1       0.100  -1.220   0.030  1.00  0.00      X     
+END

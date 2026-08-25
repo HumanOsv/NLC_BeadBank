@@ -1,0 +1,15 @@
+REMARK original generated coordinate pdb file
+ATOM      1  CG1 SOL L   1      -9.990  -2.290   0.170  1.00  0.00      X     
+ATOM      2  CG2 SOL L   1     -12.600  -1.180  -0.500  1.00  0.00      X     
+ATOM      3  CG3 SOL L   1     -15.350   0.660  -2.890  1.00  0.00      X     
+ATOM      4  CG4 SOL L   1      -5.960   0.620   0.140  1.00  0.00      X     
+ATOM      5  CG5 SOL L   1      -3.710   0.920   1.830  1.00  0.00      X     
+ATOM      6  CG6 SOL L   1      -0.360   1.460   2.040  1.00  0.00      X     
+ATOM      7  CG7 SOL L   1       2.480   0.640   2.710  1.00  0.00      X     
+ATOM      8  CG8 SOL L   1      15.610   0.420  -0.570  1.00  0.00      X     
+ATOM      9  CG9 SOL L   1       3.910  -1.250   1.340  1.00  0.00      X     
+ATOM     10 CG10 SOL L   1      12.310  -0.300  -1.850  1.00  0.00      X     
+ATOM     11 CG11 SOL L   1       7.320  -1.010   1.980  1.00  0.00      X     
+ATOM     12 CG12 SOL L   1      -8.440  -0.150  -0.240  1.00  0.00      X     
+ATOM     13 CG13 SOL L   1       9.620  -1.040  -1.400  1.00  0.00      X     
+END

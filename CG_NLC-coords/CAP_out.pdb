@@ -1,0 +1,11 @@
+REMARK original generated coordinate pdb file
+ATOM      1  CG1 CAP L   1      -8.100  -2.770   0.570  1.00  0.00      X     
+ATOM      2  CG2 CAP L   1       8.070  -0.760  -1.300  1.00  0.00      X     
+ATOM      3  CG3 CAP L   1       0.340   4.500  -1.770  1.00  0.00      X     
+ATOM      4  CG4 CAP L   1      -4.510  -2.810  -0.170  1.00  0.00      X     
+ATOM      5  CG5 CAP L   1       4.880  -0.080  -0.170  1.00  0.00      X     
+ATOM      6  CG6 CAP L   1      -0.370   3.120   1.210  1.00  0.00      X     
+ATOM      7  CG7 CAP L   1      -2.500  -1.490   1.360  1.00  0.00      X     
+ATOM      8  CG8 CAP L   1       2.270  -0.860   0.940  1.00  0.00      X     
+ATOM      9  CG9 CAP L   1      -0.680   0.460   2.130  1.00  0.00      X     
+END

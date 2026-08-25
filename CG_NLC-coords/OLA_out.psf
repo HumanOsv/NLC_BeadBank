@@ -1,0 +1,42 @@
+PSF
+
+       3 !NTITLE
+ REMARKS original generated structure x-plor psf file
+ REMARKS topology OLA.top 
+ REMARKS segment X { first NONE; last NONE; auto none  }
+
+       6 !NATOM
+       1 X    1    OLA  CG1  SC3    0.000000       45.0000           0
+       2 X    1    OLA  CG2  C1     0.000000       72.0000           0
+       3 X    1    OLA  CG3  C1     0.000000       72.0000           0
+       4 X    1    OLA  CG4  C1     0.000000       72.0000           0
+       5 X    1    OLA  CG5  SP1    0.000000       45.0000           0
+       6 X    1    OLA  CG6  SN0    0.000000       45.0000           0
+
+       5 !NBOND: bonds
+       1       2       1       5       2       6       3       4
+       4       6
+
+       4 !NTHETA: angles
+       1       2       6       2       1       5       2       6       4
+       3       4       6
+
+       0 !NPHI: dihedrals
+
+
+       0 !NIMPHI: impropers
+
+
+       0 !NDON: donors
+
+
+       0 !NACC: acceptors
+
+
+       0 !NNB
+
+       0       0       0       0       0       0
+
+       1       0 !NGRP
+       0       0       0
+

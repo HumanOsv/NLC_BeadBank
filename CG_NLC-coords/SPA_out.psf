@@ -1,0 +1,47 @@
+PSF
+
+       3 !NTITLE
+ REMARKS original generated structure x-plor psf file
+ REMARKS topology SPA.top 
+ REMARKS segment X { first NONE; last NONE; auto none  }
+
+       9 !NATOM
+       1 X    1    SPA  CG1  SP3    0.000000       45.0000           0
+       2 X    1    SPA  CG2  C1     0.000000       72.0000           0
+       3 X    1    SPA  CG3  C1     0.000000       72.0000           0
+       4 X    1    SPA  CG4  C1     0.000000       72.0000           0
+       5 X    1    SPA  CG5  SP3    0.000000       45.0000           0
+       6 X    1    SPA  CG6  SC3    0.000000       45.0000           0
+       7 X    1    SPA  CG7  SP1    0.000000       45.0000           0
+       8 X    1    SPA  CG8  P1     0.000000       72.0000           0
+       9 X    1    SPA  CG9  SN0    0.000000       45.0000           0
+
+       8 !NBOND: bonds
+       1       7       2       3       3       9       4       6
+       4       9       5       7       5       8       6       8
+
+       7 !NTHETA: angles
+       1       7       5       2       3       9       3       9       4
+       4       6       8       5       8       6       6       4       9
+       7       5       8
+
+       0 !NPHI: dihedrals
+
+
+       0 !NIMPHI: impropers
+
+
+       0 !NDON: donors
+
+
+       0 !NACC: acceptors
+
+
+       0 !NNB
+
+       0       0       0       0       0       0       0       0
+       0
+
+       1       0 !NGRP
+       0       0       0
+

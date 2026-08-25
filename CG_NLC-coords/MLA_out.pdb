@@ -1,0 +1,7 @@
+REMARK original generated coordinate pdb file
+ATOM      1  CG1 MLA L   1      -5.340   1.080   0.020  1.00  0.00      X     
+ATOM      2  CG2 MLA L   1      -2.450  -1.210  -1.140  1.00  0.00      X     
+ATOM      3  CG3 MLA L   1       1.020  -0.290   0.520  1.00  0.00      X     
+ATOM      4  CG4 MLA L   1       7.300   0.350   0.380  1.00  0.00      X     
+ATOM      5  CG5 MLA L   1       4.060   1.060   0.350  1.00  0.00      X     
+END

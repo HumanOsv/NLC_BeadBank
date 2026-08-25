@@ -1,0 +1,10 @@
+REMARK original generated coordinate pdb file
+ATOM      1  CG1 LAB1  569       2.730   0.000   0.000  1.00  0.00      X     
+ATOM      2  CG2 LAB1  569       5.630   0.000   0.000  1.00  0.00      X     
+ATOM      3  CG3 LAB1  569       8.060   0.000   0.000  1.00  0.00      X     
+ATOM      4  CG4 LAB1  569      -8.140   0.000   0.000  1.00  0.00      X     
+ATOM      5  CG5 LAB1  569      -0.140   0.000   0.000  1.00  0.00      X     
+ATOM      6  CG6 LAB1  569      -5.750   0.000   0.000  1.00  0.00      X     
+ATOM      7  CG7 LAB1  569       0.260   0.000   0.000  1.00  0.00      X     
+ATOM      8  CG8 LAB1  569      -2.620   0.000   0.000  1.00  0.00      X     
+END

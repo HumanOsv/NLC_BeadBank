@@ -1,0 +1,8 @@
+REMARK original generated coordinate pdb file
+ATOM      1  CG1 STA L   1       6.740   1.040  -0.560  1.00  0.00      X     
+ATOM      2  CG2 STA L   1       4.120  -0.070  -1.210  1.00  0.00      X     
+ATOM      3  CG3 STA L   1      -6.840  -0.400   0.190  1.00  0.00      X     
+ATOM      4  CG4 STA L   1      -2.730   0.250   1.020  1.00  0.00      X     
+ATOM      5  CG5 STA L   1       0.940  -0.010   0.400  1.00  0.00      X     
+ATOM      6  CG6 STA L   1       8.240  -0.740  -0.990  1.00  0.00      X     
+END

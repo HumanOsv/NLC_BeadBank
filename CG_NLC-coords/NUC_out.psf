@@ -1,0 +1,52 @@
+PSF
+
+       3 !NTITLE
+ REMARKS original generated structure x-plor psf file
+ REMARKS topology NUC.top 
+ REMARKS segment X { first NONE; last NONE; auto none  }
+
+      12 !NATOM
+       1 X    1    NUC  CG1  SC5    0.000000       45.0000           0
+       2 X    1    NUC  CG2  SC3    0.000000       45.0000           0
+       3 X    1    NUC  CG3  SC5    0.000000       45.0000           0
+       4 X    1    NUC  CG4  SC3    0.000000       45.0000           0
+       5 X    1    NUC  CG5  SC5    0.000000       45.0000           0
+       6 X    1    NUC  CG6  SC3    0.000000       45.0000           0
+       7 X    1    NUC  CG7  C1     0.000000       72.0000           0
+       8 X    1    NUC  CG8  C1     0.000000       72.0000           0
+       9 X    1    NUC  CG9  C1     0.000000       72.0000           0
+      10 X    1    NUC  CG10 P1     0.000000       72.0000           0
+      11 X    1    NUC  CG11 P1     0.000000       72.0000           0
+      12 X    1    NUC  CG12 P1     0.000000       72.0000           0
+
+      11 !NBOND: bonds
+       1       2       1      11       2       8       3       4
+       3      10       4       7       5       6       5      12
+       6       9      10      12      11      12
+
+      11 !NTHETA: angles
+       1       2       8       1      11      12       2       1      11
+       3       4       7       3      10      12       4       3      10
+       5       6       9       5      12      10       5      12      11
+       6       5      12      10      12      11
+
+       0 !NPHI: dihedrals
+
+
+       0 !NIMPHI: impropers
+
+
+       0 !NDON: donors
+
+
+       0 !NACC: acceptors
+
+
+       0 !NNB
+
+       0       0       0       0       0       0       0       0
+       0       0       0       0
+
+       1       0 !NGRP
+       0       0       0
+

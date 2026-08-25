@@ -1,0 +1,10 @@
+REMARK original generated coordinate pdb file
+ATOM      1  CG1 P5L L   1       8.290  -0.910   0.780  1.00  0.00      X     
+ATOM      2  CG2 P5L L   1      -9.810   0.360   0.620  1.00  0.00      X     
+ATOM      3  CG3 P5L L   1      11.980  -1.700   0.680  1.00  0.00      X     
+ATOM      4  CG4 P5L L   1      -7.020  -1.400  -0.100  1.00  0.00      X     
+ATOM      5  CG5 P5L L   1       5.730  -0.180  -0.240  1.00  0.00      X     
+ATOM      6  CG6 P5L L   1      -3.410   0.270  -0.280  1.00  0.00      X     
+ATOM      7  CG7 P5L L   1       3.140   2.470  -0.970  1.00  0.00      X     
+ATOM      8  CG8 P5L L   1      -0.250   1.090  -0.840  1.00  0.00      X     
+END
