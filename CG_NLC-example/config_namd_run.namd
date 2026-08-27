@@ -1,0 +1,100 @@
+#############################################################
+## JOB DESCRIPTION                                         ##
+#############################################################
+#
+# Run of the coarse-grained system.
+#
+#############################################################
+## ADJUSTABLE PARAMETERS                                   ##
+#############################################################
+
+GPUresident on
+
+set outputname  CG-min_1
+
+set temperature    298
+cosAngles          on
+
+structure	NLC_H2O.psf
+coordinates	 NLC_H2O.pdb
+#temperature      $temperature
+
+#firsttimestep   0
+
+# Restart coordinates Binary
+if {1} {
+set inputname           CG-min
+binCoordinates          $inputname.restart.coor
+binVelocities           $inputname.restart.vel  ;# remove the "temperature" entry if you use this!
+extendedSystem          $inputname.restart.xsc
+#colvarsInput           $inputname.restart.colvars.state
+}
+
+#############################################################
+## SIMULATION PARAMETERS                                   ##
+#############################################################
+
+# Input
+paraTypeCharmm      on
+
+parameters  martini-all-nonb.prm
+parameters  NLC_bonds_angles.prm
+# Force-Field Parameters
+#exclude             1-2
+
+exclude             scaled1-4
+1-4scaling          1.0
+switching           on
+cutoff              12.0
+switchdist          9.0
+martiniSwitching    on
+PME                 off
+pairlistdist        14.0
+dielectric          15.0
+
+# Integrator Parameters
+timestep            20.0  ;# 2fs/step
+rigidBonds          all   ;# needed for 2fs steps
+nonbondedFreq       1     ;# nonbonded forces every step
+stepspercycle       10
+
+# Constant Temperature Control
+langevin            yes    ;# do langevin dynamics
+langevinDamping     1      ;# damping coefficient (gamma) of 1/ps
+langevinTemp        $temperature
+langevinHydrogen    off    ;# don't couple langevin bath to hydrogens
+
+# Periodic Boundary Conditions
+if {0} {
+cellBasisVector1   119.81    0        0
+cellBasisVector2     0     114.84    0
+cellBasisVector3     0       0      119.98
+cellOrigin          0.00   0.00    0.00
+}
+wrapAll             on
+
+# Constant Pressure Control (variable volume)
+useGroupPressure      yes ;# needed for rigid bonds
+useFlexibleCell       no
+useConstantArea       no
+useConstantRatio      no
+
+langevinPiston        yes
+langevinPistonTarget  1.01325 ;#  in bar -> 1 atm
+langevinPistonPeriod  2000.  #usually 2000 for RBCG system
+langevinPistonDecay   1000.  #usually 1000 for RBCG system
+langevinPistonTemp    $temperature
+
+# Output
+outputName          $outputname
+restartfreq          1000
+dcdfreq              100000
+xstFreq              1000
+outputEnergies       1000
+outputPressure       1000
+
+#############################################################
+## EXECUTION SCRIPT                                        ##
+#############################################################
+
+run      50000000

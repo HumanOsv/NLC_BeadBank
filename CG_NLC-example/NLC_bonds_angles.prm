@@ -1,0 +1,376 @@
+! Parametros CHARMM consolidados (generado automaticamente)
+! Moleculas origen: CAP, DLA, GCL, KOL, LAB1, LAB2, MLA, NUC, OLA, P5L, PMT, POL, SOL, SPA, STA, TLA, T20, T80
+! Politica de conflicto usada: average
+! Umbral de dispersion (CV) para promediar: 15%
+! MODO NAMD-READY: los 17 bonds y 27 angles de alta dispersion TAMBIEN fueron promediados (marcados 'ALTA DISPERSION' abajo).
+! Este archivo NO tiene bead-pairs faltantes, pero revisa esas lineas: su promedio es menos confiable (alta variabilidad entre moleculas).
+!
+BONDS
+!
+!V(bond) = Kb*(b - b0)**2
+!Kb [kcal/mol/A**2]  b0 [A]
+!B1       B2          Kb         b0       ! origen
+!
+C1       C1           3.093212   4.5818   ! ALTA DISPERSION (CV=31%), promedio de 11 moleculas (DLA, LAB2, MLA, OLA, P5L, PMT, SPA, STA, T20, T80, TLA) - REVISAR
+C1       C3           2.247251   4.5000   ! bond
+C1       N0           3.375956   3.9200   ! bond
+C1       Na           4.249522   4.1600   ! bond
+C1       P1          10.963193   3.4800   ! bond
+C1       SC3          5.594334   4.0415   ! ALTA DISPERSION (CV=38%), promedio de 13 moleculas (CAP, DLA, KOL, LAB1, MLA, NUC, OLA, P5L, PMT, SOL, SPA, STA, TLA) - REVISAR
+C1       SC5          5.021391   3.3400   ! bond
+C1       SN0          9.626553   3.6650   ! ALTA DISPERSION (CV=92%), promedio de 2 moleculas (OLA, SPA) - REVISAR
+C1       SP1         10.705007   3.3700   ! ALTA DISPERSION (CV=59%), promedio de 2 moleculas (LAB2, T80) - REVISAR
+C5       C5           1.455426   4.0200   ! promedio de 2 moleculas (T20, T80), CV(kb)=3.4%, CV(r0)=4.6%
+C5       P3           2.783043   3.4650   ! ALTA DISPERSION (CV=20%), promedio de 2 moleculas (T20, T80) - REVISAR
+C5       SP1          6.806883   4.0800   ! ALTA DISPERSION (CV=28%), promedio de 2 moleculas (T20, T80) - REVISAR
+N0       N0           5.625837   4.0000   ! bond
+SP1      N0           5.410373   3.7800   ! bond
+SP3      N0          18.106716   2.8300   ! bond
+Na       Na           7.736377   3.8700   ! bond
+Na       P1           4.283461   3.2750   ! ALTA DISPERSION (CV=44%), promedio de 2 moleculas (P5L, SOL) - REVISAR
+Na       SP1          3.491306   3.5750   ! ALTA DISPERSION (CV=29%), promedio de 4 moleculas (KOL, P5L, POL, SOL) - REVISAR
+SP3      Na          10.428776   2.5500   ! bond
+P1       P1           7.804350   3.0360   ! ALTA DISPERSION (CV=43%), promedio de 5 moleculas (CAP, DLA, LAB1, NUC, TLA) - REVISAR
+P3       P1          10.928238   2.6300   ! promedio de 2 moleculas (LAB2, MLA), CV(kb)=1.8%, CV(r0)=0.0%
+SC3      P1           9.359032   3.6025   ! ALTA DISPERSION (CV=38%), promedio de 8 moleculas (CAP, DLA, LAB1, MLA, P5L, SOL, SPA, TLA) - REVISAR
+SC5      P1          28.980601   3.3000   ! ALTA DISPERSION (CV=31%), promedio de 3 moleculas (LAB1, NUC, SOL) - REVISAR
+SP3      P1          17.620100   2.4000   ! ALTA DISPERSION (CV=51%), promedio de 4 moleculas (DLA, LAB1, SOL, SPA) - REVISAR
+P3       SC5          7.389759   3.0150   ! promedio de 2 moleculas (T20, T80), CV(kb)=13.3%, CV(r0)=9.1%
+SP1      P3           9.014788   3.3400   ! ALTA DISPERSION (CV=19%), promedio de 4 moleculas (KOL, P5L, T20, T80) - REVISAR
+SC5      SC3         12.543499   3.1075   ! ALTA DISPERSION (CV=70%), promedio de 4 moleculas (LAB1, NUC, SOL, STA) - REVISAR
+SP1      SC3         12.708771   3.0267   ! ALTA DISPERSION (CV=38%), promedio de 3 moleculas (KOL, OLA, PMT) - REVISAR
+SC5      SP1         20.857035   2.3133   ! ALTA DISPERSION (CV=45%), promedio de 3 moleculas (STA, T20, T80) - REVISAR
+SC5      SP3          9.600143   3.0600   ! bond
+SP1      SP1         10.228390   3.3217   ! ALTA DISPERSION (CV=56%), promedio de 6 moleculas (KOL, P5L, POL, SOL, T20, T80) - REVISAR
+SP3      SP1         10.916049   2.9150   ! promedio de 2 moleculas (SOL, SPA), CV(kb)=8.9%, CV(r0)=9.9%
+SP3      SP3         10.963910   2.3000   ! bond
+
+ANGLES
+!
+!V(coseno) = K*(cos(theta)-cos(theta0))**2  [funct=2, Martini]
+!K [kcal/mol]  theta0 [grados]
+!B1       B2       B3         K         theta0  ! origen
+!
+C1       C1       C1           3.445666   118.60   ! ALTA DISPERSION (CV=52%), promedio de 3 moleculas (LAB2, PMT, STA) - REVISAR
+C1       C1       C3           2.425908   124.83   ! cos
+C1       C1       P1           4.051147    90.29   ! cos
+C1       C1       SC3          3.003506   117.72   ! ALTA DISPERSION (CV=43%), promedio de 6 moleculas (DLA, MLA, P5L, PMT, STA, TLA) - REVISAR
+C1       C1       SC5          2.844168   127.48   ! cos
+C1       C1       SN0          2.718691   124.40   ! ALTA DISPERSION (CV=16%), promedio de 2 moleculas (OLA, SPA) - REVISAR
+C1       C1       SP1          3.393881   107.50   ! cos
+C1       C3       C1           5.114723   120.12   ! cos
+C1       N0       C1           3.142925   134.79   ! cos
+C1       Na       SP1          3.238528   107.80   ! cos
+C1       P1       P3          14.710803   112.25   ! cos
+C1       SC3      P1           4.801028   100.58   ! ALTA DISPERSION (CV=41%), promedio de 8 moleculas (CAP, DLA, LAB1, MLA, P5L, SOL, SPA, TLA) - REVISAR
+SC5      SC3      C1           4.971319   123.28   ! ALTA DISPERSION (CV=52%), promedio de 4 moleculas (LAB1, NUC, SOL, STA) - REVISAR
+SP1      SC3      C1           4.118865   100.63   ! ALTA DISPERSION (CV=52%), promedio de 3 moleculas (KOL, OLA, PMT) - REVISAR
+C1       SC5      SP1          2.306405   125.08   ! cos
+C1       SN0      C1           8.813337    91.00   ! ALTA DISPERSION (CV=32%), promedio de 2 moleculas (OLA, SPA) - REVISAR
+C1       SP1      SP1          5.879541   114.22   ! cos
+C3       C1       SP1         10.492352    96.12   ! cos
+P3       C5       C5           2.488647   115.97   ! ALTA DISPERSION (CV=25%), promedio de 4 moleculas (T20, T80) - REVISAR
+C5       C5       SP1          4.021272   122.39   ! promedio de 2 moleculas (T20, T80), CV(k)=1.9%, CV(theta0)=1.0%
+C5       P3       C5           6.172323   110.89   ! ALTA DISPERSION (CV=57%), promedio de 2 moleculas (T20, T80) - REVISAR
+C5       P3       SC5          5.485182    99.47   ! ALTA DISPERSION (CV=31%), promedio de 2 moleculas (T20, T80) - REVISAR
+SP1      P3       C5           3.059273   121.44   ! ALTA DISPERSION (CV=20%), promedio de 2 moleculas (T20, T80) - REVISAR
+C5       SP1      SC5         26.583413    87.53   ! ALTA DISPERSION (CV=17%), promedio de 2 moleculas (T20, T80) - REVISAR
+N0       C1       Na           3.369981   124.61   ! cos
+SC3      C1       N0           2.425908    99.65   ! cos
+N0       N0       N0           3.154876   111.09   ! cos
+SP1      N0       N0           6.560707    96.72   ! cos
+SP3      N0       N0           5.831740    88.96   ! cos
+SP1      SP1      N0           4.457457   100.88   ! cos
+SC5      SP3      N0           2.282505   139.84   ! cos
+Na       Na       Na           5.473231   108.10   ! cos
+SP1      Na       Na           9.452677    83.18   ! cos
+SP3      Na       Na           4.708413    98.04   ! cos
+SC3      P1       Na           5.210325   111.40   ! ALTA DISPERSION (CV=30%), promedio de 2 moleculas (P5L, SOL) - REVISAR
+Na       SP1      SP1          5.525813    95.77   ! ALTA DISPERSION (CV=19%), promedio de 5 moleculas (KOL, P5L, POL, SOL) - REVISAR
+SC5      SP3      Na           3.931644   122.61   ! cos
+SP1      Na       P1           3.334130   106.35   ! ALTA DISPERSION (CV=27%), promedio de 2 moleculas (P5L, SOL) - REVISAR
+P1       P1       P1          48.609783    76.75   ! ALTA DISPERSION (CV=44%), promedio de 3 moleculas (CAP, NUC, TLA) - REVISAR
+SC3      P1       P1           9.195746   101.41   ! ALTA DISPERSION (CV=72%), promedio de 4 moleculas (CAP, DLA, LAB1, TLA) - REVISAR
+SC5      P1       P1          11.054016   123.27   ! ALTA DISPERSION (CV=41%), promedio de 2 moleculas (LAB1, NUC) - REVISAR
+SP3      P1       P1          30.222275    79.15   ! ALTA DISPERSION (CV=34%), promedio de 2 moleculas (DLA, LAB1) - REVISAR
+SC3      SC5      P1           9.384959    90.36   ! ALTA DISPERSION (CV=71%), promedio de 3 moleculas (LAB1, NUC, SOL) - REVISAR
+SP1      SP3      P1          15.374044    98.87   ! ALTA DISPERSION (CV=125%), promedio de 2 moleculas (SOL, SPA) - REVISAR
+P3       C5       SP1         22.645793    69.34   ! promedio de 2 moleculas (T20, T80), CV(k)=1.0%, CV(theta0)=10.3%
+SC3      P1       P3           4.851816   109.53   ! cos
+P3       SC5      P3          11.633604    99.86   ! ALTA DISPERSION (CV=25%), promedio de 2 moleculas (T20, T80) - REVISAR
+P3       SC5      SP1         10.157744   132.36   ! ALTA DISPERSION (CV=20%), promedio de 2 moleculas (T20, T80) - REVISAR
+SP1      SP1      P3           4.529159   108.84   ! ALTA DISPERSION (CV=61%), promedio de 4 moleculas (KOL, P5L, T20, T80) - REVISAR
+SC3      C1       SN0          2.742591   125.68   ! ALTA DISPERSION (CV=47%), promedio de 2 moleculas (OLA, SPA) - REVISAR
+SP3      P1       SC3          9.159895   120.65   ! ALTA DISPERSION (CV=45%), promedio de 2 moleculas (DLA, SPA) - REVISAR
+SC3      SC5      SP1          3.477533   107.74   ! cos
+SC5      P1       SP3         10.552103   123.91   ! promedio de 2 moleculas (LAB1, SOL), CV(k)=14.4%, CV(theta0)=4.1%
+SC5      SP1      SP1          3.310229   127.22   ! cos
+SP1      SP1      SP1          4.804015   109.73   ! ALTA DISPERSION (CV=48%), promedio de 5 moleculas (KOL, POL, SOL, T20, T80) - REVISAR
+SP3      SP1      SP1          4.935468   102.47   ! cos
+SP3      SC5      SP3         12.033939    66.47   ! cos
+SP3      SP1      SP3         38.456023   101.62   ! cos
+SP3      SP3      SP3         20.972753    86.24   ! cos
+
+!==============================================================================
+! BONDS CONFLICTIVOS (alta dispersion entre moleculas)
+! NO se promediaron - valores por molecula listados para revision/eleccion manual
+! Formato: ! B1 B2 -> MOLECULA: kb=... r0=...
+!==============================================================================
+!
+! C1       C1       (N=11, mean kb=3.0932, median kb=2.9614)
+!    DLA      kb=  2.476697   r0=  4.3600
+!    LAB2     kb=  5.039794   r0=  4.4400
+!    MLA      kb=  2.333174   r0=  4.5400
+!    OLA      kb=  1.947299   r0=  4.4800
+!    P5L      kb=  2.031549   r0=  4.5900
+!    PMT      kb=  4.266850   r0=  4.4200
+!    SPA      kb=  3.031310   r0=  4.6600
+!    STA      kb=  2.961401   r0=  4.7300
+!    TLA      kb=  3.171726   r0=  4.6900
+!    T20      kb=  2.844288   r0=  4.6300
+!    T80      kb=  3.921248   r0=  4.8600
+!
+! C1       SC3      (N=13, mean kb=5.5943, median kb=4.7615)
+!    CAP      kb=  5.217734   r0=  4.3800
+!    DLA      kb=  4.144479   r0=  3.9600
+!    KOL      kb=  6.941444   r0=  3.7800
+!    LAB1     kb=  3.956142   r0=  4.1000
+!    MLA      kb=  3.656071   r0=  3.8100
+!    NUC      kb=  9.065607   r0=  4.4100
+!    OLA      kb=  5.408700   r0=  4.0300
+!    P5L      kb=  4.267686   r0=  4.0400
+!    PMT      kb=  4.761472   r0=  3.8900
+!    SOL      kb=  3.609226   r0=  4.0200
+!    SPA      kb=  7.434154   r0=  4.1600
+!    STA      kb=  9.994383   r0=  3.8400
+!    TLA      kb=  4.269240   r0=  4.1200
+!
+! C1       SN0      (N=2, mean kb=9.6266, median kb=9.6266)
+!    OLA      kb=  3.330664   r0=  3.5100
+!    SPA      kb= 15.922443   r0=  3.8200
+!
+! C1       SP1      (N=2, mean kb=10.7050, median kb=10.7050)
+!    LAB2     kb=  6.246893   r0=  3.3400
+!    T80      kb= 15.163121   r0=  3.4000
+!
+! C5       P3       (N=2, mean kb=2.7830, median kb=2.7830)
+!    T20      kb=  2.383843   r0=  3.5000
+!    T80      kb=  3.182242   r0=  3.4300
+!
+! C5       SP1      (N=2, mean kb=6.8069, median kb=6.8069)
+!    T20      kb=  8.159536   r0=  4.2000
+!    T80      kb=  5.454230   r0=  3.9600
+!
+! Na       P1       (N=2, mean kb=4.2835, median kb=4.2835)
+!    P5L      kb=  2.956740   r0=  3.1900
+!    SOL      kb=  5.610182   r0=  3.3600
+!
+! Na       SP1      (N=4, mean kb=3.4913, median kb=3.3518)
+!    KOL      kb=  3.550072   r0=  3.6900
+!    P5L      kb=  3.153561   r0=  3.4800
+!    POL      kb=  2.438934   r0=  3.6400
+!    SOL      kb=  4.822658   r0=  3.4900
+!
+! P1       P1       (N=5, mean kb=7.8043, median kb=6.5521)
+!    CAP      kb=  7.649618   r0=  2.8500
+!    DLA      kb=  6.552103   r0=  3.2300
+!    LAB1     kb=  4.922323   r0=  3.0900
+!    NUC      kb= 13.502868   r0=  3.0400
+!    TLA      kb=  6.394837   r0=  2.9700
+!
+! P1       SC3      (N=8, mean kb=9.3590, median kb=8.7059)
+!    CAP      kb= 17.041707   r0=  3.6000
+!    DLA      kb=  9.492949   r0=  3.4600
+!    LAB1     kb=  6.336401   r0=  3.6700
+!    MLA      kb= 11.275454   r0=  3.5000
+!    P5L      kb=  7.043977   r0=  3.6000
+!    SOL      kb=  6.269957   r0=  3.6800
+!    SPA      kb=  8.500717   r0=  3.6900
+!    TLA      kb=  8.911090   r0=  3.6200
+!
+! P1       SC5      (N=3, mean kb=28.9806, median kb=32.0767)
+!    LAB1     kb= 35.974307   r0=  3.1900
+!    NUC      kb= 32.076721   r0=  3.3200
+!    SOL      kb= 18.890774   r0=  3.3900
+!
+! P1       SP3      (N=4, mean kb=17.6201, median kb=19.3422)
+!    DLA      kb= 20.065010   r0=  2.3600
+!    LAB1     kb= 26.581859   r0=  2.4200
+!    SOL      kb=  5.214149   r0=  2.5500
+!    SPA      kb= 18.619383   r0=  2.2700
+!
+! P3       SP1      (N=4, mean kb=9.0148, median kb=9.2017)
+!    KOL      kb=  9.479087   r0=  3.3100
+!    P5L      kb=  6.805927   r0=  3.3500
+!    T20      kb= 10.849904   r0=  3.3600
+!    T80      kb=  8.924235   r0=  3.3400
+!
+! SC3      SC5      (N=4, mean kb=12.5435, median kb=9.5127)
+!    LAB1     kb=  9.111974   r0=  3.2000
+!    NUC      kb= 25.459489   r0=  2.8700
+!    SOL      kb=  5.689173   r0=  3.2200
+!    STA      kb=  9.913360   r0=  3.1400
+!
+! SC3      SP1      (N=3, mean kb=12.7088, median kb=15.2290)
+!    KOL      kb= 15.228967   r0=  3.0200
+!    OLA      kb= 15.707935   r0=  3.0200
+!    PMT      kb=  7.189412   r0=  3.0400
+!
+! SC5      SP1      (N=3, mean kb=20.8570, median kb=15.9543)
+!    STA      kb= 31.616754   r0=  2.7500
+!    T20      kb= 15.954350   r0=  2.4200
+!    T80      kb= 15.000000   r0=  1.7700
+!
+! SP1      SP1      (N=6, mean kb=10.2284, median kb=7.2769)
+!    KOL      kb=  7.550669   r0=  3.2800
+!    P5L      kb=  6.212715   r0=  3.1900
+!    POL      kb=  7.003227   r0=  3.2600
+!    SOL      kb=  6.830306   r0=  3.2900
+!    T20      kb= 20.748805   r0=  3.5300
+!    T80      kb= 13.024618   r0=  3.3800
+!
+
+!==============================================================================
+! ANGLES CONFLICTIVOS (alta dispersion entre moleculas)
+! NO se promediaron - valores por molecula listados para revision/eleccion manual
+! Formato: ! B1 B2 B3 -> MOLECULA: k=... theta0=...
+!==============================================================================
+!
+! C1       C1       C1       (N=3, mean k=3.4457, median k=2.9756)
+!    LAB2     k=    5.4254   theta0=  116.09
+!    PMT      k=    1.9359   theta0=  113.93
+!    STA      k=    2.9756   theta0=  125.78
+!
+! C1       C1       SC3      (N=6, mean k=3.0035, median k=2.8979)
+!    DLA      k=    3.2027   theta0=  118.38
+!    MLA      k=    1.7089   theta0=  119.31
+!    P5L      k=    3.3580   theta0=  130.35
+!    PMT      k=    1.9001   theta0=  113.42
+!    STA      k=    5.2581   theta0=   97.58
+!    TLA      k=    2.5932   theta0=  127.27
+!
+! C1       C1       SN0      (N=2, mean k=2.7187, median k=2.7187)
+!    OLA      k=    2.4140   theta0=  115.64
+!    SPA      k=    3.0234   theta0=  133.16
+!
+! C1       SC3      P1       (N=8, mean k=4.8010, median k=5.0191)
+!    CAP      k=    5.5449   theta0=  110.76
+!    DLA      k=    7.2538   theta0=   92.11
+!    LAB1     k=    2.1033   theta0=   93.54
+!    MLA      k=    6.5129   theta0=   96.84
+!    P5L      k=    2.2467   theta0=  103.59
+!    SOL      k=    3.8958   theta0=  123.47
+!    SPA      k=    6.3576   theta0=   86.07
+!    TLA      k=    4.4933   theta0=   98.28
+!
+! C1       SC3      SC5      (N=4, mean k=4.9713, median k=4.3439)
+!    LAB1     k=    2.9159   theta0=  123.21
+!    NUC      k=    8.2815   theta0=  121.62
+!    SOL      k=    2.9278   theta0=  129.27
+!    STA      k=    5.7600   theta0=  119.04
+!
+! C1       SC3      SP1      (N=3, mean k=4.1189, median k=4.4575)
+!    KOL      k=    6.0588   theta0=   92.70
+!    OLA      k=    4.4575   theta0=  101.55
+!    PMT      k=    1.8403   theta0=  107.64
+!
+! C1       SN0      C1       (N=2, mean k=8.8133, median k=8.8133)
+!    OLA      k=    6.7997   theta0=   94.91
+!    SPA      k=   10.8270   theta0=   87.10
+!
+! C5       C5       P3       (N=4, mean k=2.4886, median k=2.5335)
+!    T20      k=    2.1152   theta0=  116.34
+!    T20      k=    2.9517   theta0=  112.04
+!    T80      k=    1.8164   theta0=  115.80
+!    T80      k=    3.0712   theta0=  119.69
+!
+! C5       P3       C5       (N=2, mean k=6.1723, median k=6.1723)
+!    T20      k=    3.6687   theta0=  110.45
+!    T80      k=    8.6759   theta0=  111.33
+!
+! C5       P3       SC5      (N=2, mean k=5.4852, median k=5.4852)
+!    T20      k=    6.6922   theta0=   80.86
+!    T80      k=    4.2782   theta0=  118.08
+!
+! C5       P3       SP1      (N=2, mean k=3.0593, median k=3.0593)
+!    T20      k=    2.6171   theta0=  122.65
+!    T80      k=    3.5014   theta0=  120.22
+!
+! C5       SP1      SC5      (N=2, mean k=26.5834, median k=26.5834)
+!    T20      k=   29.8399   theta0=   85.81
+!    T80      k=   23.3270   theta0=   89.24
+!
+! Na       P1       SC3      (N=2, mean k=5.2103, median k=5.2103)
+!    P5L      k=    4.0989   theta0=  109.95
+!    SOL      k=    6.3217   theta0=  112.84
+!
+! Na       SP1      SP1      (N=5, mean k=5.5258, median k=5.7481)
+!    KOL      k=    5.0550   theta0=   94.76
+!    P5L      k=    6.9551   theta0=   88.57
+!    POL      k=    4.0750   theta0=   99.12
+!    POL      k=    5.7481   theta0=  102.48
+!    SOL      k=    5.7959   theta0=   93.94
+!
+! P1       Na       SP1      (N=2, mean k=3.3341, median k=3.3341)
+!    P5L      k=    3.9794   theta0=  114.62
+!    SOL      k=    2.6888   theta0=   98.08
+!
+! P1       P1       P1       (N=3, mean k=48.6098, median k=53.8360)
+!    CAP      k=   53.8360   theta0=   79.08
+!    NUC      k=   66.7902   theta0=   69.69
+!    TLA      k=   25.2032   theta0=   81.49
+!
+! P1       P1       SC3      (N=4, mean k=9.1957, median k=6.3576)
+!    CAP      k=   18.9890   theta0=   86.15
+!    DLA      k=    7.5167   theta0=  108.00
+!    LAB1     k=    5.1984   theta0=  105.89
+!    TLA      k=    5.0789   theta0=  105.58
+!
+! P1       P1       SC5      (N=2, mean k=11.0540, median k=11.0540)
+!    LAB1     k=    7.8752   theta0=  124.44
+!    NUC      k=   14.2328   theta0=  122.10
+!
+! P1       P1       SP3      (N=2, mean k=30.2223, median k=30.2223)
+!    DLA      k=   37.4761   theta0=   80.56
+!    LAB1     k=   22.9685   theta0=   77.74
+!
+! P1       SC5      SC3      (N=3, mean k=9.3850, median k=11.1974)
+!    LAB1     k=   11.1974   theta0=   89.23
+!    NUC      k=   14.9498   theta0=   80.55
+!    SOL      k=    2.0076   theta0=  101.31
+!
+! P1       SP3      SP1      (N=2, mean k=15.3740, median k=15.3740)
+!    SOL      k=    1.8164   theta0=  114.70
+!    SPA      k=   28.9316   theta0=   83.03
+!
+! P3       SC5      P3       (N=2, mean k=11.6336, median k=11.6336)
+!    T20      k=   13.7070   theta0=   99.15
+!    T80      k=    9.5602   theta0=  100.56
+!
+! P3       SC5      SP1      (N=2, mean k=10.1577, median k=10.1577)
+!    T20      k=   11.5679   theta0=  138.40
+!    T80      k=    8.7476   theta0=  126.31
+!
+! P3       SP1      SP1      (N=4, mean k=4.5292, median k=4.5710)
+!    KOL      k=    7.1941   theta0=   96.67
+!    P5L      k=    1.7806   theta0=  116.20
+!    T20      k=    6.5607   theta0=  103.61
+!    T80      k=    2.5813   theta0=  118.87
+!
+! SC3      C1       SN0      (N=2, mean k=2.7426, median k=2.7426)
+!    OLA      k=    1.8284   theta0=  124.10
+!    SPA      k=    3.6568   theta0=  127.26
+!
+! SC3      P1       SP3      (N=2, mean k=9.1599, median k=9.1599)
+!    DLA      k=    6.2500   theta0=  135.53
+!    SPA      k=   12.0698   theta0=  105.76
+!
+! SP1      SP1      SP1      (N=5, mean k=4.8040, median k=4.6248)
+!    KOL      k=    4.2663   theta0=  104.05
+!    POL      k=    4.8040   theta0=  110.06
+!    SOL      k=    1.9359   theta0=  120.58
+!    T20      k=    8.3891   theta0=  105.68
+!    T80      k=    4.6248   theta0=  108.26
+!
+
+END
